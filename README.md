@@ -3,7 +3,7 @@
 Official reference implementation for:
 
 > **Physics-informed active multiscale learning for digital rock permeability estimation under limited imaging budgets**  
-> Wei Wu, Shuyan Ren
+> Wei Wu, Longyuan Wu
 
 ## Overview
 
